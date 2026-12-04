@@ -1,0 +1,304 @@
+# مكتبة pyxdg للغة APL
+
+مكتبة xdg للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `xdg`.
+
+## التثبيت
+
+```
+عمار مكتبة تحميل pyxdg
+```
+
+أو من داخل مشروعك:
+
+```apl
+استورد xdg
+```
+
+## الاستخدام
+
+المكتبة بتلف حزمة Python اسمها `xdg`، فلازم تكون متسطبة:
+
+```
+pip install pyxdg
+```
+
+## الكلمات اللي بتضيفها
+
+**274 عنصراً عربياً** (الدوال: 256، الثوابت: 18).
+
+| الكلمة | تقابل في Python | النوع |
+|---|---|---|
+| `كسدج_أساس_ديريكتوري_جلب_رونتيم_دير` | `xdg.BaseDirectory.get_runtime_dir` | دالة |
+| `كسدج_أساس_ديريكتوري_حمّل_أول_إعداد` | `xdg.BaseDirectory.load_first_config` | دالة |
+| `كسدج_أساس_ديريكتوري_حمّل_إعداد_باثس` | `xdg.BaseDirectory.load_config_paths` | دالة |
+| `كسدج_أساس_ديريكتوري_حمّل_بيانات_باثس` | `xdg.BaseDirectory.load_data_paths` | دالة |
+| `كسدج_أساس_ديريكتوري_ساف_إعداد_مسار` | `xdg.BaseDirectory.save_config_path` | دالة |
+| `كسدج_أساس_ديريكتوري_ساف_بيانات_مسار` | `xdg.BaseDirectory.save_data_path` | دالة |
+| `كسدج_أساس_ديريكتوري_ساف_حالة_مسار` | `xdg.BaseDirectory.save_state_path` | دالة |
+| `كسدج_أساس_ديريكتوري_ساف_ذاكرة_مؤقتة_مسار` | `xdg.BaseDirectory.save_cache_path` | دالة |
+| `كسدج_إعداد_ضبط_ذاكرة_مؤقتة_وقت` | `xdg.Config.setCacheTime` | دالة |
+| `كسدج_إعداد_ضبط_روت_نمط` | `xdg.Config.setRootMode` | دالة |
+| `كسدج_إعداد_ضبط_لغة` | `xdg.Config.setLocale` | دالة |
+| `كسدج_إعداد_ضبط_نافذة_ماناجير` | `xdg.Config.setWindowManager` | دالة |
+| `كسدج_إعداد_ضبط_يكون_ثيم` | `xdg.Config.setIconTheme` | دالة |
+| `كسدج_إعداد_ضبط_يكون_حجم` | `xdg.Config.setIconSize` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري` | `xdg.DesktopEntry.DesktopEntry` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_بارس` | `xdg.DesktopEntry.DesktopEntry.parse` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_تشيك_جمّع` | `xdg.DesktopEntry.DesktopEntry.checkGroup` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_تشيك_فقط_شو_ين` | `xdg.DesktopEntry.DesktopEntry.checkOnlyShowIn` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_تشيك_كاتيجوري` | `xdg.DesktopEntry.DesktopEntry.checkCategorie` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_تشيك_كاتيجوريس` | `xdg.DesktopEntry.DesktopEntry.checkCategories` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_تشيك_مفتاح` | `xdg.DesktopEntry.DesktopEntry.checkKey` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_تشيك_نوع` | `xdg.DesktopEntry.DesktopEntry.checkType` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_تشيك_يكستراس` | `xdg.DesktopEntry.DesktopEntry.checkExtras` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جد_تري_يكسيك` | `xdg.DesktopEntry.DesktopEntry.findTryExec` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جديد` | `xdg.DesktopEntry.DesktopEntry.new` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جلب_FS_نوع` | `xdg.DesktopEntry.DesktopEntry.getFSType` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جلب_URL` | `xdg.DesktopEntry.DesktopEntry.getURL` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جلب_اسم` | `xdg.DesktopEntry.DesktopEntry.getName` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جلب_افتراضي_اب` | `xdg.DesktopEntry.DesktopEntry.getDefaultApp` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جلب_اكتيونس` | `xdg.DesktopEntry.DesktopEntry.getActions` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جلب_بروتوكولس` | `xdg.DesktopEntry.DesktopEntry.getProtocols` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جلب_بيناري_باتيرن` | `xdg.DesktopEntry.DesktopEntry.getBinaryPattern` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جلب_تري_يكسيك` | `xdg.DesktopEntry.DesktopEntry.getTryExec` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جلب_تيرمينال` | `xdg.DesktopEntry.DesktopEntry.getTerminal` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جلب_تيرمينال_خيارات` | `xdg.DesktopEntry.DesktopEntry.getTerminalOptions` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جلب_جينيريك_اسم` | `xdg.DesktopEntry.DesktopEntry.getGenericName` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جلب_دوك_مسار` | `xdg.DesktopEntry.DesktopEntry.getDocPath` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جلب_ديف` | `xdg.DesktopEntry.DesktopEntry.getDev` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جلب_رتّب_وردير` | `xdg.DesktopEntry.DesktopEntry.getSortOrder` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جلب_ريدونلي` | `xdg.DesktopEntry.DesktopEntry.getReadonly` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جلب_ستارتوب_WM_كلاس` | `xdg.DesktopEntry.DesktopEntry.getStartupWMClass` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جلب_ستارتوب_نوتيفي` | `xdg.DesktopEntry.DesktopEntry.getStartupNotify` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جلب_سوالو_تيتل` | `xdg.DesktopEntry.DesktopEntry.getSwallowTitle` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جلب_سوالو_يكسيك` | `xdg.DesktopEntry.DesktopEntry.getSwallowExec` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جلب_سيرفيك_أنواع` | `xdg.DesktopEntry.DesktopEntry.getServiceTypes` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جلب_طبّق_نوتيفي` | `xdg.DesktopEntry.DesktopEntry.getMapNotify` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جلب_فقط_شو_ين` | `xdg.DesktopEntry.DesktopEntry.getOnlyShowIn` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جلب_فيرسيون` | `xdg.DesktopEntry.DesktopEntry.getVersion` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جلب_فيرسيون_نص` | `xdg.DesktopEntry.DesktopEntry.getVersionString` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جلب_كاتيجوريس` | `xdg.DesktopEntry.DesktopEntry.getCategories` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جلب_كومينت` | `xdg.DesktopEntry.DesktopEntry.getComment` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جلب_كيوردس` | `xdg.DesktopEntry.DesktopEntry.getKeywords` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جلب_ماونت_بوينت` | `xdg.DesktopEntry.DesktopEntry.getMountPoint` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جلب_مسار` | `xdg.DesktopEntry.DesktopEntry.getPath` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جلب_ملف_باتيرن` | `xdg.DesktopEntry.DesktopEntry.getFilePattern` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جلب_ميم_أنواع` | `xdg.DesktopEntry.DesktopEntry.getMimeTypes` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جلب_ميم_نوع` | `xdg.DesktopEntry.DesktopEntry.getMimeType` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جلب_ميني_يكون` | `xdg.DesktopEntry.DesktopEntry.getMiniIcon` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جلب_نو_ديسبلي` | `xdg.DesktopEntry.DesktopEntry.getNoDisplay` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جلب_نوت_شو_ين` | `xdg.DesktopEntry.DesktopEntry.getNotShowIn` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جلب_نوع` | `xdg.DesktopEntry.DesktopEntry.getType` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جلب_هيدين` | `xdg.DesktopEntry.DesktopEntry.getHidden` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جلب_ونماونت_يكون` | `xdg.DesktopEntry.DesktopEntry.getUnmountIcon` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جلب_يكستينسيونس` | `xdg.DesktopEntry.DesktopEntry.getExtensions` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جلب_يكسيك` | `xdg.DesktopEntry.DesktopEntry.getExec` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جلب_يكون` | `xdg.DesktopEntry.DesktopEntry.getIcon` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جلب_ينكودينج` | `xdg.DesktopEntry.DesktopEntry.getEncoding` | دالة |
+| `كسدج_ديسكتوب_ينتري_ديسكتوب_ينتري_جلب_ينيتيال_بريفيرينك` | `xdg.DesktopEntry.DesktopEntry.getInitialPreference` | دالة |
+| `كسدج_ريسينت_فيليس_ريسينت_فيليس` | `xdg.RecentFiles.RecentFiles` | دالة |
+| `كسدج_ريسينت_فيليس_ريسينت_فيليس_أضف_ملف` | `xdg.RecentFiles.RecentFiles.addFile` | دالة |
+| `كسدج_ريسينت_فيليس_ريسينت_فيليس_احذف_ملف` | `xdg.RecentFiles.RecentFiles.deleteFile` | دالة |
+| `كسدج_ريسينت_فيليس_ريسينت_فيليس_اكتب` | `xdg.RecentFiles.RecentFiles.write` | دالة |
+| `كسدج_ريسينت_فيليس_ريسينت_فيليس_بارس` | `xdg.RecentFiles.RecentFiles.parse` | دالة |
+| `كسدج_ريسينت_فيليس_ريسينت_فيليس_جلب_فيليس` | `xdg.RecentFiles.RecentFiles.getFiles` | دالة |
+| `كسدج_ريسينت_فيليس_ريسينت_فيليس_رتّب` | `xdg.RecentFiles.RecentFiles.sort` | دالة |
+| `كسدج_ريسينت_فيليس_ريسينت_ملف` | `xdg.RecentFiles.RecentFile` | دالة |
+| `كسدج_لغة_حدّث` | `xdg.Locale.update` | دالة |
+| `كسدج_لغة_يكسباند_لانجواجيس` | `xdg.Locale.expand_languages` | دالة |
+| `كسدج_ميم_MIM_يتيب` | `xdg.Mime.MIMEtype` | دالة |
+| `كسدج_ميم_MIM_يتيب_جلب_كومينت` | `xdg.Mime.MIMEtype.get_comment` | دالة |
+| `كسدج_ميم_MIM_يتيب_كانونيكال` | `xdg.Mime.MIMEtype.canonical` | دالة |
+| `كسدج_ميم_MIM_يتيب_ينهيريتس_فروم` | `xdg.Mime.MIMEtype.inherits_from` | دالة |
+| `كسدج_ميم_تجاهل_ماجيك_روليس` | `xdg.Mime.DiscardMagicRules` | دالة |
+| `كسدج_ميم_جلب_نوع` | `xdg.Mime.get_type` | دالة |
+| `كسدج_ميم_جلب_نوع_2` | `xdg.Mime.get_type2` | دالة |
+| `كسدج_ميم_جلب_نوع_حسب_اسم` | `xdg.Mime.get_type_by_name` | دالة |
+| `كسدج_ميم_جلب_نوع_حسب_بيانات` | `xdg.Mime.get_type_by_data` | دالة |
+| `كسدج_ميم_جلب_نوع_حسب_كونتينتس` | `xdg.Mime.get_type_by_contents` | دالة |
+| `كسدج_ميم_جلب_يكستينسيونس` | `xdg.Mime.get_extensions` | دالة |
+| `كسدج_ميم_جلوب_DB` | `xdg.Mime.GlobDB` | دالة |
+| `كسدج_ميم_جلوب_DB_أول_طابق` | `xdg.Mime.GlobDB.first_match` | دالة |
+| `كسدج_ميم_جلوب_DB_فيناليس` | `xdg.Mime.GlobDB.finalise` | دالة |
+| `كسدج_ميم_جلوب_DB_كل_مطابقات` | `xdg.Mime.GlobDB.all_matches` | دالة |
+| `كسدج_ميم_جلوب_DB_ميرج_ملف` | `xdg.Mime.GlobDB.merge_file` | دالة |
+| `كسدج_ميم_حدّث_ذاكرة_مؤقتة` | `xdg.Mime.update_cache` | دالة |
+| `كسدج_ميم_لوكوب` | `xdg.Mime.lookup` | دالة |
+| `كسدج_ميم_ماجيك_DB` | `xdg.Mime.MagicDB` | دالة |
+| `كسدج_ميم_ماجيك_DB_طابق` | `xdg.Mime.MagicDB.match` | دالة |
+| `كسدج_ميم_ماجيك_DB_طابق_بيانات` | `xdg.Mime.MagicDB.match_data` | دالة |
+| `كسدج_ميم_ماجيك_DB_فيناليس` | `xdg.Mime.MagicDB.finalise` | دالة |
+| `كسدج_ميم_ماجيك_DB_ميرج_ملف` | `xdg.Mime.MagicDB.merge_file` | دالة |
+| `كسدج_ميم_ماجيك_رول` | `xdg.Mime.MagicRule` | دالة |
+| `كسدج_ميم_ماجيك_رول_طابق` | `xdg.Mime.MagicRule.match` | دالة |
+| `كسدج_ميم_ماجيك_رول_طابق_0` | `xdg.Mime.MagicRule.match0` | دالة |
+| `كسدج_ميم_ماجيك_رول_فروم_ملف` | `xdg.Mime.MagicRule.from_file` | دالة |
+| `كسدج_ميم_ماجيك_رول_ماكسلين` | `xdg.Mime.MagicRule.maxlen` | دالة |
+| `كسدج_ميم_ماجيك_طابق_أي` | `xdg.Mime.MagicMatchAny` | دالة |
+| `كسدج_ميم_ماجيك_طابق_أي_طابق` | `xdg.Mime.MagicMatchAny.match` | دالة |
+| `كسدج_ميم_ماجيك_طابق_أي_فروم_رول_تري` | `xdg.Mime.MagicMatchAny.from_rule_tree` | دالة |
+| `كسدج_ميم_ماجيك_طابق_أي_فروم_ملف` | `xdg.Mime.MagicMatchAny.from_file` | دالة |
+| `كسدج_ميم_ماجيك_طابق_أي_ماكسلين` | `xdg.Mime.MagicMatchAny.maxlen` | دالة |
+| `كسدج_ميم_هل_نص_ملف` | `xdg.Mime.is_text_file` | دالة |
+| `كسدج_ميم_ونكنون_ماجيك_رول_فورمات` | `xdg.Mime.UnknownMagicRuleFormat` | دالة |
+| `كسدج_ميم_ينستال_ميم_معلومات` | `xdg.Mime.install_mime_info` | دالة |
+| `كسدج_مينو_XML_مينو_بويلدير` | `xdg.Menu.XMLMenuBuilder` | دالة |
+| `كسدج_مينو_XML_مينو_بويلدير_بارس` | `xdg.Menu.XMLMenuBuilder.parse` | دالة |
+| `كسدج_مينو_XML_مينو_بويلدير_بارس_اب_دير` | `xdg.Menu.XMLMenuBuilder.parse_app_dir` | دالة |
+| `كسدج_مينو_XML_مينو_بويلدير_بارس_افتراضي_اب_دير` | `xdg.Menu.XMLMenuBuilder.parse_default_app_dir` | دالة |
+| `كسدج_مينو_XML_مينو_بويلدير_بارس_افتراضي_ديريكتوري_دير` | `xdg.Menu.XMLMenuBuilder.parse_default_directory_dir` | دالة |
+| `كسدج_مينو_XML_مينو_بويلدير_بارس_افتراضي_ميرج_ديرس` | `xdg.Menu.XMLMenuBuilder.parse_default_merge_dirs` | دالة |
+| `كسدج_مينو_XML_مينو_بويلدير_بارس_ديريكتوري_دير` | `xdg.Menu.XMLMenuBuilder.parse_directory_dir` | دالة |
+| `كسدج_مينو_XML_مينو_بويلدير_بارس_رول` | `xdg.Menu.XMLMenuBuilder.parse_rule` | دالة |
+| `كسدج_مينو_XML_مينو_بويلدير_بارس_رول_نود` | `xdg.Menu.XMLMenuBuilder.parse_rule_node` | دالة |
+| `كسدج_مينو_XML_مينو_بويلدير_بارس_كد_ليجاسي_ديرس` | `xdg.Menu.XMLMenuBuilder.parse_kde_legacy_dirs` | دالة |
+| `كسدج_مينو_XML_مينو_بويلدير_بارس_لياوت` | `xdg.Menu.XMLMenuBuilder.parse_layout` | دالة |
+| `كسدج_مينو_XML_مينو_بويلدير_بارس_ليجاسي_دير` | `xdg.Menu.XMLMenuBuilder.parse_legacy_dir` | دالة |
+| `كسدج_مينو_XML_مينو_بويلدير_بارس_منطقي_وب` | `xdg.Menu.XMLMenuBuilder.parse_bool_op` | دالة |
+| `كسدج_مينو_XML_مينو_بويلدير_بارس_موف` | `xdg.Menu.XMLMenuBuilder.parse_move` | دالة |
+| `كسدج_مينو_XML_مينو_بويلدير_بارس_ميرج_دير` | `xdg.Menu.XMLMenuBuilder.parse_merge_dir` | دالة |
+| `كسدج_مينو_XML_مينو_بويلدير_بارس_ميرج_ملف` | `xdg.Menu.XMLMenuBuilder.parse_merge_file` | دالة |
+| `كسدج_مينو_XML_مينو_بويلدير_بارس_مينو` | `xdg.Menu.XMLMenuBuilder.parse_menu` | دالة |
+| `كسدج_مينو_XML_مينو_بويلدير_بارس_نود` | `xdg.Menu.XMLMenuBuilder.parse_node` | دالة |
+| `كسدج_مينو_XML_مينو_بويلدير_بوست_بارس` | `xdg.Menu.XMLMenuBuilder.post_parse` | دالة |
+| `كسدج_مينو_XML_مينو_بويلدير_جينيرات_فقط_الوكاتيد` | `xdg.Menu.XMLMenuBuilder.generate_only_allocated` | دالة |
+| `كسدج_مينو_XML_مينو_بويلدير_جينيرات_نوت_فقط_الوكاتيد` | `xdg.Menu.XMLMenuBuilder.generate_not_only_allocated` | دالة |
+| `كسدج_مينو_XML_مينو_بويلدير_ميرج_ليجاسي_دير` | `xdg.Menu.XMLMenuBuilder.merge_legacy_dir` | دالة |
+| `كسدج_مينو_XML_مينو_بويلدير_ميرج_ملف` | `xdg.Menu.XMLMenuBuilder.merge_file` | دالة |
+| `كسدج_مينو_XML_مينو_بويلدير_هاندل_موفيس` | `xdg.Menu.XMLMenuBuilder.handle_moves` | دالة |
+| `كسدج_مينو_بارس` | `xdg.Menu.parse` | دالة |
+| `كسدج_مينو_رول` | `xdg.Menu.Rule` | دالة |
+| `كسدج_مينو_رول_ابلي` | `xdg.Menu.Rule.apply` | دالة |
+| `كسدج_مينو_رول_فروم_فيلينام` | `xdg.Menu.Rule.fromFilename` | دالة |
+| `كسدج_مينو_سيباراتور` | `xdg.Menu.Separator` | دالة |
+| `كسدج_مينو_لياوت` | `xdg.Menu.Layout` | دالة |
+| `كسدج_مينو_موف` | `xdg.Menu.Move` | دالة |
+| `كسدج_مينو_مينو` | `xdg.Menu.Menu` | دالة |
+| `كسدج_مينو_مينو_أضف_سوبمينو` | `xdg.Menu.Menu.addSubmenu` | دالة |
+| `كسدج_مينو_مينو_جلب_اسم` | `xdg.Menu.Menu.getName` | دالة |
+| `كسدج_مينو_مينو_جلب_جينيريك_اسم` | `xdg.Menu.Menu.getGenericName` | دالة |
+| `كسدج_مينو_مينو_جلب_كومينت` | `xdg.Menu.Menu.getComment` | دالة |
+| `كسدج_مينو_مينو_جلب_مسار` | `xdg.Menu.Menu.getPath` | دالة |
+| `كسدج_مينو_مينو_جلب_مينو` | `xdg.Menu.Menu.getMenu` | دالة |
+| `كسدج_مينو_مينو_جلب_مينو_ينتري` | `xdg.Menu.Menu.getMenuEntry` | دالة |
+| `كسدج_مينو_مينو_جلب_يكون` | `xdg.Menu.Menu.getIcon` | دالة |
+| `كسدج_مينو_مينو_جلب_ينتريس` | `xdg.Menu.Menu.getEntries` | دالة |
+| `كسدج_مينو_مينو_رتّب` | `xdg.Menu.Menu.sort` | دالة |
+| `كسدج_مينو_مينو_ميرج_ينلين` | `xdg.Menu.Menu.merge_inline` | دالة |
+| `كسدج_مينو_مينو_ينتري` | `xdg.Menu.MenuEntry` | دالة |
+| `كسدج_مينو_مينو_ينتري_جلب_دير` | `xdg.Menu.MenuEntry.getDir` | دالة |
+| `كسدج_مينو_مينو_ينتري_جلب_نوع` | `xdg.Menu.MenuEntry.getType` | دالة |
+| `كسدج_مينو_مينو_ينتري_حدّث_اتريبوتيس` | `xdg.Menu.MenuEntry.updateAttributes` | دالة |
+| `كسدج_مينو_مينو_ينتري_ذاكرة_مؤقتة` | `xdg.Menu.MenuEntryCache` | دالة |
+| `كسدج_مينو_مينو_ينتري_ذاكرة_مؤقتة_أضف_مينو_ينتريس` | `xdg.Menu.MenuEntryCache.add_menu_entries` | دالة |
+| `كسدج_مينو_مينو_ينتري_ذاكرة_مؤقتة_جلب_مينو_ينتريس` | `xdg.Menu.MenuEntryCache.get_menu_entries` | دالة |
+| `كسدج_مينو_مينو_ينتري_ساف` | `xdg.Menu.MenuEntry.save` | دالة |
+| `كسدج_مينو_مينو_ينتري_ضبط_اتريبوتيس` | `xdg.Menu.MenuEntry.setAttributes` | دالة |
+| `كسدج_مينو_هيدير` | `xdg.Menu.Header` | دالة |
+| `كسدج_مينو_يديتور_مينو_يديتور` | `xdg.MenuEditor.MenuEditor` | دالة |
+| `كسدج_مينو_يديتور_مينو_يديتور_إنشاء_سيباراتور` | `xdg.MenuEditor.MenuEditor.createSeparator` | دالة |
+| `كسدج_مينو_يديتور_مينو_يديتور_إنشاء_مينو` | `xdg.MenuEditor.MenuEditor.createMenu` | دالة |
+| `كسدج_مينو_يديتور_مينو_يديتور_إنشاء_مينو_ينتري` | `xdg.MenuEditor.MenuEditor.createMenuEntry` | دالة |
+| `كسدج_مينو_يديتور_مينو_يديتور_احذف_سيباراتور` | `xdg.MenuEditor.MenuEditor.deleteSeparator` | دالة |
+| `كسدج_مينو_يديتور_مينو_يديتور_احذف_مينو` | `xdg.MenuEditor.MenuEditor.deleteMenu` | دالة |
+| `كسدج_مينو_يديتور_مينو_يديتور_احذف_مينو_ينتري` | `xdg.MenuEditor.MenuEditor.deleteMenuEntry` | دالة |
+| `كسدج_مينو_يديتور_مينو_يديتور_انسخ_مينو_ينتري` | `xdg.MenuEditor.MenuEditor.copyMenuEntry` | دالة |
+| `كسدج_مينو_يديتور_مينو_يديتور_بارس` | `xdg.MenuEditor.MenuEditor.parse` | دالة |
+| `كسدج_مينو_يديتور_مينو_يديتور_جلب_اكتيون` | `xdg.MenuEditor.MenuEditor.getAction` | دالة |
+| `كسدج_مينو_يديتور_مينو_يديتور_ريفيرت_مينو` | `xdg.MenuEditor.MenuEditor.revertMenu` | دالة |
+| `كسدج_مينو_يديتور_مينو_يديتور_ريفيرت_مينو_ينتري` | `xdg.MenuEditor.MenuEditor.revertMenuEntry` | دالة |
+| `كسدج_مينو_يديتور_مينو_يديتور_ساف` | `xdg.MenuEditor.MenuEditor.save` | دالة |
+| `كسدج_مينو_يديتور_مينو_يديتور_موف_سيباراتور` | `xdg.MenuEditor.MenuEditor.moveSeparator` | دالة |
+| `كسدج_مينو_يديتور_مينو_يديتور_موف_مينو` | `xdg.MenuEditor.MenuEditor.moveMenu` | دالة |
+| `كسدج_مينو_يديتور_مينو_يديتور_موف_مينو_ينتري` | `xdg.MenuEditor.MenuEditor.moveMenuEntry` | دالة |
+| `كسدج_مينو_يديتور_مينو_يديتور_هيد_مينو` | `xdg.MenuEditor.MenuEditor.hideMenu` | دالة |
+| `كسدج_مينو_يديتور_مينو_يديتور_هيد_مينو_ينتري` | `xdg.MenuEditor.MenuEditor.hideMenuEntry` | دالة |
+| `كسدج_مينو_يديتور_مينو_يديتور_ونهيد_مينو` | `xdg.MenuEditor.MenuEditor.unhideMenu` | دالة |
+| `كسدج_مينو_يديتور_مينو_يديتور_ونهيد_مينو_ينتري` | `xdg.MenuEditor.MenuEditor.unhideMenuEntry` | دالة |
+| `كسدج_مينو_يديتور_مينو_يديتور_يديت_مينو` | `xdg.MenuEditor.MenuEditor.editMenu` | دالة |
+| `كسدج_مينو_يديتور_مينو_يديتور_يديت_مينو_ينتري` | `xdg.MenuEditor.MenuEditor.editMenuEntry` | دالة |
+| `كسدج_وتيل_و` | `xdg.util.u` | دالة |
+| `كسدج_يكسيبتيونس_بارسينج_خطأ` | `xdg.Exceptions.ParsingError` | دالة |
+| `كسدج_يكسيبتيونس_خطأ` | `xdg.Exceptions.Error` | دالة |
+| `كسدج_يكسيبتيونس_دوبليكات_جمّع_خطأ` | `xdg.Exceptions.DuplicateGroupError` | دالة |
+| `كسدج_يكسيبتيونس_دوبليكات_مفتاح_خطأ` | `xdg.Exceptions.DuplicateKeyError` | دالة |
+| `كسدج_يكسيبتيونس_فاليداتيون_خطأ` | `xdg.Exceptions.ValidationError` | دالة |
+| `كسدج_يكسيبتيونس_نو_ثيم_خطأ` | `xdg.Exceptions.NoThemeError` | دالة |
+| `كسدج_يكسيبتيونس_نو_جمّع_خطأ` | `xdg.Exceptions.NoGroupError` | دالة |
+| `كسدج_يكسيبتيونس_نو_مفتاح_خطأ` | `xdg.Exceptions.NoKeyError` | دالة |
+| `كسدج_يكون_ثيم_جلب_يكون_بيانات` | `xdg.IconTheme.getIconData` | دالة |
+| `كسدج_يكون_ثيم_جلب_يكون_مسار` | `xdg.IconTheme.getIconPath` | دالة |
+| `كسدج_يكون_ثيم_ديريكتوري_حجم_ديستانك` | `xdg.IconTheme.DirectorySizeDistance` | دالة |
+| `كسدج_يكون_ثيم_ديريكتوري_مطابقات_حجم` | `xdg.IconTheme.DirectoryMatchesSize` | دالة |
+| `كسدج_يكون_ثيم_لوكوب_يكون` | `xdg.IconTheme.LookupIcon` | دالة |
+| `كسدج_يكون_ثيم_يكون_بيانات` | `xdg.IconTheme.IconData` | دالة |
+| `كسدج_يكون_ثيم_يكون_بيانات_بارس` | `xdg.IconTheme.IconData.parse` | دالة |
+| `كسدج_يكون_ثيم_يكون_بيانات_تشيك_جمّع` | `xdg.IconTheme.IconData.checkGroup` | دالة |
+| `كسدج_يكون_ثيم_يكون_بيانات_تشيك_مفتاح` | `xdg.IconTheme.IconData.checkKey` | دالة |
+| `كسدج_يكون_ثيم_يكون_بيانات_تشيك_يكستراس` | `xdg.IconTheme.IconData.checkExtras` | دالة |
+| `كسدج_يكون_ثيم_يكون_بيانات_جلب_اتاتش_بوينتس` | `xdg.IconTheme.IconData.getAttachPoints` | دالة |
+| `كسدج_يكون_ثيم_يكون_بيانات_جلب_ديسبلي_اسم` | `xdg.IconTheme.IconData.getDisplayName` | دالة |
+| `كسدج_يكون_ثيم_يكون_بيانات_جلب_يمبيديد_نص_ريكتانجل` | `xdg.IconTheme.IconData.getEmbeddedTextRectangle` | دالة |
+| `كسدج_يكون_ثيم_يكون_ثيم` | `xdg.IconTheme.IconTheme` | دالة |
+| `كسدج_يكون_ثيم_يكون_ثيم_بارس` | `xdg.IconTheme.IconTheme.parse` | دالة |
+| `كسدج_يكون_ثيم_يكون_ثيم_تشيك_جمّع` | `xdg.IconTheme.IconTheme.checkGroup` | دالة |
+| `كسدج_يكون_ثيم_يكون_ثيم_تشيك_مفتاح` | `xdg.IconTheme.IconTheme.checkKey` | دالة |
+| `كسدج_يكون_ثيم_يكون_ثيم_تشيك_يكستراس` | `xdg.IconTheme.IconTheme.checkExtras` | دالة |
+| `كسدج_يكون_ثيم_يكون_ثيم_جلب_أدنى_حجم` | `xdg.IconTheme.IconTheme.getMinSize` | دالة |
+| `كسدج_يكون_ثيم_يكون_ثيم_جلب_أقصى_حجم` | `xdg.IconTheme.IconTheme.getMaxSize` | دالة |
+| `كسدج_يكون_ثيم_يكون_ثيم_جلب_اسم` | `xdg.IconTheme.IconTheme.getName` | دالة |
+| `كسدج_يكون_ثيم_يكون_ثيم_جلب_ثريشولد` | `xdg.IconTheme.IconTheme.getThreshold` | دالة |
+| `كسدج_يكون_ثيم_يكون_ثيم_جلب_حجم` | `xdg.IconTheme.IconTheme.getSize` | دالة |
+| `كسدج_يكون_ثيم_يكون_ثيم_جلب_دير` | `xdg.IconTheme.IconTheme.getDir` | دالة |
+| `كسدج_يكون_ثيم_يكون_ثيم_جلب_ديريكتوريس` | `xdg.IconTheme.IconTheme.getDirectories` | دالة |
+| `كسدج_يكون_ثيم_يكون_ثيم_جلب_سكال` | `xdg.IconTheme.IconTheme.getScale` | دالة |
+| `كسدج_يكون_ثيم_يكون_ثيم_جلب_سكاليد_ديريكتوريس` | `xdg.IconTheme.IconTheme.getScaledDirectories` | دالة |
+| `كسدج_يكون_ثيم_يكون_ثيم_جلب_كومينت` | `xdg.IconTheme.IconTheme.getComment` | دالة |
+| `كسدج_يكون_ثيم_يكون_ثيم_جلب_كونتيكست` | `xdg.IconTheme.IconTheme.getContext` | دالة |
+| `كسدج_يكون_ثيم_يكون_ثيم_جلب_نوع` | `xdg.IconTheme.IconTheme.getType` | دالة |
+| `كسدج_يكون_ثيم_يكون_ثيم_جلب_هيدين` | `xdg.IconTheme.IconTheme.getHidden` | دالة |
+| `كسدج_يكون_ثيم_يكون_ثيم_جلب_يكسامبل` | `xdg.IconTheme.IconTheme.getExample` | دالة |
+| `كسدج_يكون_ثيم_يكون_ثيم_جلب_ينهيريتس` | `xdg.IconTheme.IconTheme.getInherits` | دالة |
+| `كسدج_يني_ملف_هل_اسي` | `xdg.IniFile.is_ascii` | دالة |
+| `كسدج_يني_ملف_يني_ملف` | `xdg.IniFile.IniFile` | دالة |
+| `كسدج_يني_ملف_يني_ملف_أضف_جمّع` | `xdg.IniFile.IniFile.addGroup` | دالة |
+| `كسدج_يني_ملف_يني_ملف_احذف_جمّع` | `xdg.IniFile.IniFile.removeGroup` | دالة |
+| `كسدج_يني_ملف_يني_ملف_احذف_مفتاح` | `xdg.IniFile.IniFile.removeKey` | دالة |
+| `كسدج_يني_ملف_يني_ملف_اكتب` | `xdg.IniFile.IniFile.write` | دالة |
+| `كسدج_يني_ملف_يني_ملف_بارس` | `xdg.IniFile.IniFile.parse` | دالة |
+| `كسدج_يني_ملف_يني_ملف_تشيك_بولين` | `xdg.IniFile.IniFile.checkBoolean` | دالة |
+| `كسدج_يني_ملف_يني_ملف_تشيك_بوينت` | `xdg.IniFile.IniFile.checkPoint` | دالة |
+| `كسدج_يني_ملف_يني_ملف_تشيك_جمّع` | `xdg.IniFile.IniFile.checkGroup` | دالة |
+| `كسدج_يني_ملف_يني_ملف_تشيك_رقم` | `xdg.IniFile.IniFile.checkNumber` | دالة |
+| `كسدج_يني_ملف_يني_ملف_تشيك_ريجيكس` | `xdg.IniFile.IniFile.checkRegex` | دالة |
+| `كسدج_يني_ملف_يني_ملف_تشيك_قيمة` | `xdg.IniFile.IniFile.checkValue` | دالة |
+| `كسدج_يني_ملف_يني_ملف_تشيك_مفتاح` | `xdg.IniFile.IniFile.checkKey` | دالة |
+| `كسدج_يني_ملف_يني_ملف_تشيك_نص` | `xdg.IniFile.IniFile.checkString` | دالة |
+| `كسدج_يني_ملف_يني_ملف_تشيك_يكستراس` | `xdg.IniFile.IniFile.checkExtras` | دالة |
+| `كسدج_يني_ملف_يني_ملف_تشيك_ينتيجير` | `xdg.IniFile.IniFile.checkInteger` | دالة |
+| `كسدج_يني_ملف_يني_ملف_جراوبس` | `xdg.IniFile.IniFile.groups` | دالة |
+| `كسدج_يني_ملف_يني_ملف_جلب` | `xdg.IniFile.IniFile.get` | دالة |
+| `كسدج_يني_ملف_يني_ملف_جلب_قائمة` | `xdg.IniFile.IniFile.getList` | دالة |
+| `كسدج_يني_ملف_يني_ملف_جلب_ملف_اسم` | `xdg.IniFile.IniFile.getFileName` | دالة |
+| `كسدج_يني_ملف_يني_ملف_ضبط` | `xdg.IniFile.IniFile.set` | دالة |
+| `كسدج_يني_ملف_يني_ملف_فاليدات` | `xdg.IniFile.IniFile.validate` | دالة |
+| `كسدج_يني_ملف_يني_ملف_يملك_جمّع` | `xdg.IniFile.IniFile.hasGroup` | دالة |
+| `كسدج_يني_ملف_يني_ملف_يملك_مفتاح` | `xdg.IniFile.IniFile.hasKey` | دالة |
+| `كسدج_ميم_FREE_NS` | `xdg.Mime.FREE_NS` | ثابت |
+| `كسدج_ميم_PY3` | `xdg.Mime.PY3` | ثابت |
+| `كسدج_ميم_XML_ناميسباك` | `xdg.Mime.XML_NAMESPACE` | ثابت |
+| `كسدج_مينو_EMPTY` | `xdg.Menu.EMPTY` | ثابت |
+| `كسدج_مينو_NOT_SHOW_IN` | `xdg.Menu.NOT_SHOW_IN` | ثابت |
+| `كسدج_مينو_NO_EXEC` | `xdg.Menu.NO_EXEC` | ثابت |
+| `كسدج_مينو_NO_ديسبلي` | `xdg.Menu.NO_DISPLAY` | ثابت |
+| `كسدج_مينو_PY3` | `xdg.Menu.PY3` | ثابت |
+| `كسدج_مينو_TYPE_DIR` | `xdg.Menu.TYPE_DIR` | ثابت |
+| `كسدج_مينو_TYPE_FILE` | `xdg.Menu.TYPE_FILE` | ثابت |
+| `كسدج_مينو_ديليتيد` | `xdg.Menu.DELETED` | ثابت |
+| `كسدج_مينو_رول_TYPE_استثناء` | `xdg.Menu.Rule.TYPE_EXCLUDE` | ثابت |
+| `كسدج_مينو_رول_TYPE_تضمين` | `xdg.Menu.Rule.TYPE_INCLUDE` | ثابت |
+| `كسدج_مينو_مينو_ينتري_TYPE_BOTH` | `xdg.Menu.MenuEntry.TYPE_BOTH` | ثابت |
+| `كسدج_مينو_مينو_ينتري_TYPE_USER` | `xdg.Menu.MenuEntry.TYPE_USER` | ثابت |
+| `كسدج_مينو_مينو_ينتري_TYPE_سيستيم` | `xdg.Menu.MenuEntry.TYPE_SYSTEM` | ثابت |
+| `كسدج_مينو_هيدين` | `xdg.Menu.HIDDEN` | ثابت |
+| `كسدج_وتيل_PY3` | `xdg.util.PY3` | ثابت |
