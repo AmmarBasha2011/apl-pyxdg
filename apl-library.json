@@ -1,20 +1,20 @@
 {
-  "name": "pyxdg",
-  "package": "pyxdg",
-  "version": "1.0.0",
-  "title": "مكتبة pyxdg — مكتبة xdg للغة APL للغة APL",
-  "description": "مكتبة xdg للغة APL. كلمات عربية للغة APL تلف حزمة xdg.",
-  "entry": "pyxdg_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyxdg"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyxdg"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyxdg"
+ "name": "pyxdg",
+ "package": "pyxdg",
+ "version": "1.0.0",
+ "title": "مكتبة pyxdg للغة APL",
+ "description": "مكتبة xdg للغة APL. كلمات عربية للغة APL تلف حزمة xdg.",
+ "entry": "pyxdg_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyxdg"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyxdg"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyxdg"
 }
